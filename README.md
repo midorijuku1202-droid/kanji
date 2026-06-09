@@ -1,1 +1,1 @@
-# kanji
+# kanri
